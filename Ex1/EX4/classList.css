@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+#caixa {
+    width: 200px;
+    height: 100px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightgray;
+    
+    font-size: 18px;
+}
+
+.controls button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.controls button:hover {
+    background-color: #0056b3;
+}
+
+.resaltat {
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+}
+
+.borde {
+    border: 4px dashed red;
+}
+
+.majúscules {
+    text-transform: uppercase;
+}
